@@ -1,0 +1,43 @@
+# ─── Chat Model ───────────────────────────────────────────
+chat:
+  model: "deepinfra/google/gemma-4-31B-it"
+  api_key_env: "DEEPINFRA_API_KEY"
+  temperature: 0.7
+  max_tokens: 9086
+  stream: true
+
+# ─── System Prompt ────────────────────────────────────────
+system_prompt_path: "prompts/lesson_plan_system_prompt.md"
+
+# ─── Feature Flags ────────────────────────────────────────
+features:
+  voice_input: true
+  voice_output: false
+  dev_login: false
+
+# ─── Auth ─────────────────────────────────────────────────
+auth:
+  method: "email_password"
+  admin_emails:
+    - "safikhan2000@gmail.com"
+    - "am.ananya@gmail.com"
+    - "ananya@bodhan.ai"
+
+# ─── Storage ──────────────────────────────────────────────
+storage:
+  experiment_version: "context_v1"
+  store_dir: "./data/store"
+  audio_dir: "./data/audio"
+
+# ─── UI ───────────────────────────────────────────────────
+ui:
+  app_title: "TA-bot with Context"
+  max_messages_per_session: 50
+  show_token_counter: true
+  show_latency: true
+  voice_languages:
+    - "English"
+    - "Hindi"
+    - "Telugu"
+    - "Tamil"
+    - "Kannada"
